@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    /* Primary Gold */
+    --color-brand-gold: #F2B705;
+    --color-brand-gold-dark: #C99700;
+
+    /* Primary Blue */
+    --color-brand-blue: #3FA9E0;
+    --color-brand-blue-dark: #1F6FA8;
+
+    /* Accent Red */
+    --color-brand-red: #E6392F;
+  }
+}
+@theme {
+  --color-brand-gold: #F2B705;
+  --color-brand-gold-dark: #C99700;
+  --color-brand-blue: #3FA9E0;
+}
