@@ -19,15 +19,15 @@ export function Navbar() {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur-md">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <nav className="sticky top-0 z-50 w-full bg-white/50  bg-background/95 backdrop-blur">
+  <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-2">
               <img
                 src="\images\GoldfinchNewlogoreBg.png"
                 alt="Goldfinch Coatings Logo"
-                className="h-20 w-auto object-contain"
+                className="h-18 w-auto object-contain"
               />
             </Link>
           </div>
