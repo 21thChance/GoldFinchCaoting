@@ -6,3 +6,34 @@ name: 'Goldfinch Coatings',
   email: 'info@goldfinchcoatings.com',
   phone: '+91 XXX XXX XXXX',
 }
+
+export const APPLICATIONS = [
+  {
+    id: 'heavy-machinery',
+    title: 'Heavy Machinery & Structural Steel',
+    description: 'High-performance coatings designed to withstand harsh industrial environments, providing superior corrosion protection and durability for heavy equipment and structural applications.',
+    image: '',
+    products: ['PU Primer', 'Epoxy Primer', 'PU Topcoats'],
+  },
+  {
+    id: 'general-industrial',
+    title: 'General Industrial Fabrication',
+    description: 'Versatile coating solutions for diverse industrial manufacturing needs, from small components to large fabricated structures, ensuring lasting protection and professional finish.',
+    image: '',
+    products: ['PU Systems', 'Quick Drying Enamel', 'Solid Colors'],
+  },
+  {
+    id: 'furniture-wood',
+    title: 'Furniture & Wood Finishes',
+    description: 'Premium wood coatings delivering exceptional aesthetic appeal and protection for residential, commercial, and hospitality furniture applications.',
+    image: '',
+    products: ['PU Topcoats (Matte/Satin/Gloss)', 'Custom Colors', 'Special Effects'],
+  },
+  {
+    id: 'glass-decorative',
+    title: 'Decorative & Functional Glass Panels',
+    description: 'Specialized glass coatings for architectural and decorative applications, combining visual impact with functional performance.',
+    image: '',
+    products: ['Aluminum & Pearl Pigments', 'Custom Color Development', 'Special Effects'],
+  },
+];
