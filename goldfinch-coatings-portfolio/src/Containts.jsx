@@ -37,3 +37,26 @@ export const APPLICATIONS = [
     products: ['Aluminum & Pearl Pigments', 'Custom Color Development', 'Special Effects'],
   },
 ];
+
+export const WHY_CHOOSE_US = [
+  {
+    title: 'Proximity Advantage',
+    description: 'Based in Pune\'s industrial belt, we provide rapid response, local technical support, and reduced logistics costs for our customers.',
+    icon: 'MapPin',
+  },
+  {
+    title: 'Quality Assurance',
+    description: 'Every product undergoes rigorous quality control to ensure consistent performance and reliability in demanding applications.',
+    icon: 'Shield',
+  },
+  {
+    title: 'Technical Support',
+    description: 'Expert guidance from our experienced team, from product selection to application techniques and troubleshooting.',
+    icon: 'Users',
+  },
+  {
+    title: 'Customization & Agility',
+    description: 'Flexible approach to meet unique project requirements with custom color matching and product formulation capabilities.',
+    icon: 'Zap',
+  },
+];

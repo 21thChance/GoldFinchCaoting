@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
-import { APPLICATIONS, COMPANY_DETAILS } from '../Containts'
-import { ArrowRight } from 'lucide-react'
+import { APPLICATIONS, COMPANY_DETAILS, WHY_CHOOSE_US } from '../Containts'
+import { ArrowRight, MapPin, Shield, Users, Zap } from 'lucide-react'
 export function Home() {
     return (
         <>
@@ -39,7 +39,7 @@ export function Home() {
                     </div>
                 </div>
             </section>
-            <section className='py-20 bg-white'>
+            <section className='py-20 bg-gray-50'>
                 <div className='container mx-auto px-4 sm:px-6 lg:px-8'>
                     <div className='text-center mb-20'>
                         <h2 className='text-3xl font-bold tracking-tight text-slate-800 sm:text-4xl'>Market Segments</h2>
@@ -49,7 +49,7 @@ export function Home() {
                         {APPLICATIONS.map((app) => (
                             <div
                                 key={app.id}
-                                className="overflow-hidden rounded-xl bg-white shadow-md transition-all hover:shadow-xl flex flex-col h-full border border-slate-100"
+                                className="overflow-hidden rounded-lg bg-white shadow-lg transition-all hover:shadow-xl flex flex-col h-full border border-slate-100"
                             >
                                 {/* Image Container */}
                                 <div className="relative aspect-4/3 w-full overflow-hidden">
@@ -81,6 +81,80 @@ export function Home() {
                         ))}
                     </div>
 
+                </div>
+            </section>
+            <section className="py-20 bg-white ">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8 ">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                        <div>
+                            <h2 className="text-xl font-bold tracking-tight text-slate-800 sm:text-3xl">
+                                Why Goldfinch Coatings?
+
+                            </h2>
+                            {/* The brand-red line using your v4 theme */}
+                            <div className="h-1.5 w-20 bg-brand-red mt-4 rounded-full mb-6" />
+
+                            <p className="mt-4 text-slate-600 text-lg">
+                                Built on technical expertise and a customer-centric approach, we deliver more than just paint—we provide comprehensive protection solutions.
+                            </p>
+
+                            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                {WHY_CHOOSE_US.map((feature, index) => (
+                                    <div key={index} className="flex gap-4">
+                                        <div className="flex-none">
+                                            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-brand-blue/10 text-brand-blue">
+                                                {feature.icon === "MapPin" && <MapPin className="size-5" />}
+                                                {feature.icon === "Shield" && <Shield className="size-5" />}
+                                                {feature.icon === "Users" && <Users className="size-5" />}
+                                                {feature.icon === "Zap" && <Zap className="size-5" />}
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <h3 className="font-semibold text-slate-900">{feature.title}</h3>
+                                            <p className="mt-1 text-sm text-slate-500">
+                                                {feature.description}
+                                            </p>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+
+                        {/* Right side: Image using standard img tag */}
+                        <div className="relative aspect-square lg:aspect-auto lg:h-[400px] rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+                            <img
+                                src="/images/industrial-coating-quality-test.png" // Note the /images/ path
+                                alt="Technical Quality Assurance"
+                                className="w-full h-full"
+                            />
+                            {/* Decorative Overlay */}
+                            {/* <div className="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-2xl" /> */}
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <section className="py-20 bg-brand-blue-dark text-white">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+                        Ready to enhance your product's performance?
+                    </h2>
+
+                    <p className="mt-4 text-lg opacity-90 max-w-2xl mx-auto">
+                        Contact our technical team today for product samples or to schedule
+                        a consultation at our Pune facility.
+                    </p>
+
+                    <div className="mt-10">
+                        {/* Converted Button to standard Link with v4 brand classes */}
+                        <Link
+                            to="/contact"
+                            className="inline-flex items-center justify-center rounded-md bg-brand-gold px-12 py-4 text-lg font-bold text-slate-900 shadow-xl transition-all hover:bg-brand-gold-dark hover:scale-105"
+                        >
+                            Get In Touch
+                        </Link>
+                    </div>
                 </div>
             </section>
         </>
