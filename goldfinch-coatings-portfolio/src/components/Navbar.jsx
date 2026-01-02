@@ -1,15 +1,9 @@
 import * as React from "react";
 import { Link, useLocation } from "react-router-dom"; 
 import { Menu, X } from "lucide-react";
+import { NAV_LINKS } from "../Containts";
 
 
-const NAV_LINKS = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/products", label: "Products" },
-  { href: "/applications", label: "Applications" },
-  
-];
 
 export function Navbar() {
   const [isOpen, setIsOpen] = React.useState(false);

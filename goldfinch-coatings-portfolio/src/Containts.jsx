@@ -2,10 +2,18 @@ export const COMPANY_DETAILS = {
 name: 'Goldfinch Coatings',
   tagline: 'Specialty Industrial Coatings for Performance & Protection',
   established: '2024',
-  location: 'Pune – Industrial Belt, Maharashtra, India',
+  location: 'Pune – Gat no.90, jadhav wasti chimbali, tal, dist, Khed, Maharashtra 412105',
   email: 'info@goldfinchcoatings.com',
-  phone: '+91 XXX XXX XXXX',
+  phone: '+91 902 156 6322',
 }
+
+export const NAV_LINKS = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/products", label: "Products" },
+  { href: "/applications", label: "Applications" },
+  
+];
 
 export const APPLICATIONS = [
   {
