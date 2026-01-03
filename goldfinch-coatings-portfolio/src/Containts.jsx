@@ -15,6 +15,14 @@ export const NAV_LINKS = [
   
 ];
 
+export const LEADERSHIP = {
+  name: 'Prashant R. Dalvi',
+  qualification: 'B.Tech in Chemical Technology (Surface Coating Technology)',
+  experience: '13+ years',
+  previousCompanies: ['Nippon Paints', 'Kansai Nerolac'],
+  bio: 'With over 13 years of expertise in surface coating technology and a specialized degree in Chemical Technology, Prashant brings deep technical knowledge and industry experience from leading paint manufacturers to Goldfinch Coatings.',
+};
+
 export const APPLICATIONS = [
   {
     id: 'heavy-machinery',
