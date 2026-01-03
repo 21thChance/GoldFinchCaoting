@@ -4,28 +4,28 @@ import { COMPANY_DETAILS, LEADERSHIP } from "../Containts";
 export function About() {
     return (
         <>
-            <section className="bg-slate-50 py-16 md:py-24">
+            <section className="bg-slate-100 py-16 md:py-20">
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h1 className="text-4xl font-extrabold tracking-tight text-brand-gold sm:text-5xl">About Goldfinch Coatings</h1>
                     <p className="mt-6 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
                         Established in {COMPANY_DETAILS.established}, we are a Pune-based specialty coatings manufacturer dedicated to
-                        technical excellence and industrial protection.
+                        technical excellence and industrial protection across diverse market segments. Our mission is to deliver high-performance, customized coating solutions that meet the evolving needs of our customers.
                     </p>
                 </div>
                 <div className="mt-8 flex justify-center">
                     <div className="h-1 w-24 bg-brand-blue rounded-full" />
                 </div>
             </section>
-            <section className="py-20 bg-white">
+            <section className="py-20 ">
                 <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
                         {/* Image Container - Adjusted to prevent unwanted cropping on desktop */}
-                        <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-xl order-2 lg:order-1 border border-slate-100">
+                        <div className="order-2 lg:order-1 flex justify-center lg:justify-end bg-white  rounded-2xl shadow-lg border border-slate-200">
                             <img
                                 src="/images/industrial-manufacturing-facility.png"
                                 alt="Goldfinch Coatings Manufacturing Facility in Pune"
-                                className="w-full h-full "
+                                className="w-full max-w-lg lg:max-w-xl object-contain rounded-2xl shadow-xl border-slate-200"
                             />
                         </div>
 
@@ -38,7 +38,7 @@ export function About() {
                             <p className="mt-6 text-lg text-slate-600 leading-relaxed">
                                 Goldfinch Coatings represents the next generation of industrial paint manufacturing.
                                 Located in the heart of Pune's industrial belt, our state-of-the-art facility is
-                                equipped to handle complex formulations for demanding applications.
+                                equipped to handle complex formulations for demanding applications across various sectors.
                             </p>
 
                             <div className="mt-8 space-y-4">
@@ -47,6 +47,7 @@ export function About() {
                                     "Precision Custom Color Development",
                                     "Rigorous Technical Quality Assurance",
                                     "Sustainable & High-Performance Formulations",
+                                    "Innovative Product Development"
                                 ].map((item, i) => (
                                     <div key={i} className="flex items-center gap-3">
                                         {/* Using brand-blue from your v4 theme */}
