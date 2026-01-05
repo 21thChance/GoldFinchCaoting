@@ -5,6 +5,7 @@ import { Home } from './pages/Home'
 import { Footer } from './components/Footer'
 import { About } from './pages/About'
 import { Contact } from './pages/Contact'
+import { Application } from './pages/Application'
 
 export function App() {
 
@@ -15,7 +16,8 @@ export function App() {
         <Navbar />
         {/* <Home/> */}
         {/* <About/> */}
-        <Contact/>
+        {/* <Contact/>   */}
+        <Application/>
         <Footer/>
       
 

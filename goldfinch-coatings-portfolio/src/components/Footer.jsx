@@ -5,7 +5,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 
 export function Footer() {
     return (
-        <footer className=" bg-slate-100 ">
+        <footer className=" bg-slate-100 border ">
             <div className="container mx-auto px-4 py-8 sm:px-6 lg:px-8 lg:py-6">
                 <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 
