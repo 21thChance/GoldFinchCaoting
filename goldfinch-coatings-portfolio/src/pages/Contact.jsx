@@ -71,7 +71,10 @@ export function Contact() {
                                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                                 <div className="space-y-2">
                                                     <label className="text-sm font-semibold text-slate-700" htmlFor="name">Full Name</label>
-                                                    <input id="name" className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter Name" required />
+                                                    <input 
+                                                    id="name" 
+                                                    className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" 
+                                                    placeholder="Enter Name" required />
                                                 </div>
                                                 <div className="space-y-2">
                                                     <label className="text-sm font-semibold text-slate-700" htmlFor="email">Email Address</label>

@@ -121,7 +121,7 @@ export function About() {
               <img 
                 src="/images/PrashantDalvi.png" 
                 alt={LEADERSHIP.name} 
-                className="w-full h-full" 
+                className="w-full h-full object-cover" 
               />
             </div>
 
