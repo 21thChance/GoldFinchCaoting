@@ -14,7 +14,7 @@ export function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 w-full bg-white/50  bg-background/95 backdrop-blur">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto px-5 sm:px-6 lg:px-4">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-2">
@@ -33,7 +33,7 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   to={link.href}
-                  className={`text-sm font-semibold transition-colors hover:underline hover:text-brand-blue ${pathname === link.href ? "text-brand-blue" : "text-slate-600"
+                  className={`text font-bold transition-colors hover:underline hover:text-brand-blue ${pathname === link.href ? "text-brand-blue" : "text-slate-600"
                     }`}
                 >
                   {link.label}

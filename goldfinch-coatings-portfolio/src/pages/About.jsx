@@ -4,10 +4,17 @@ import { COMPANY_DETAILS, LEADERSHIP } from "../Containts";
 export function About() {
     return (
         <>
-            <section className="bg-slate-100 py-16 md:py-20">
-                <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h1 className="text-4xl font-extrabold tracking-tight text-brand-gold sm:text-5xl">About Goldfinch Coatings</h1>
-                    <p className="mt-6 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+            <section className="relative overflow-hidden bg-brand-blue py-20 text-white md:py-32 h-[600px] flex items-center" >
+                <div className="absolute inset-0 z-0 opacity-25">
+                    <img src="\images\Industrial_paint_manufacturing_atGoldfinchCoatings.png"
+                        alt="Industrial backgroung"
+                        className="h-full w-full object-cover"
+                    />
+                </div>
+
+                <div className="container relative mx-auto px-4 sm:px-6 lg:px-8 ">
+                    <h1 className="text-balance text-4xl font font-extrabold tracking-tight sm:text-5xl lg:text-7xl text-brand-gold">About Goldfinch Coatings</h1>
+                    <p className="mt-6 text-pretty tracking-tight text-lg text-white sm:text-2xl">
                         Established in {COMPANY_DETAILS.established}, we are a Pune-based specialty coatings manufacturer dedicated to
                         technical excellence and industrial protection across diverse market segments. Our mission is to deliver high-performance, customized coating solutions that meet the evolving needs of our customers.
                     </p>
