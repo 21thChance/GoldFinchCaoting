@@ -1,26 +1,63 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { COMPANY_DETAILS } from "../Containts";
 import { useState } from "react";
+import emailjs from "@emailjs/browser"
 
 export function Contact() {
-      const [isSubmitted, setIsSubmitted] = useState(false)
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        contactNo: "",
+        message: "",
+    })
+
+    const handleChanges = (event) => {
+        const { name, value } = event.target
+        setFormData((prev) => ({
+            ...prev,
+            [name]: value,
+        }))
+    }
+    const [isSubmitted, setIsSubmitted] = useState(false)
 
     const handleSubmit = (e) => {
-  e.preventDefault();
-  
-  // 1. Capture the data from the form
-  const formData = new FormData(e.currentTarget);
-  const data = Object.fromEntries(formData.entries());
-  
-  // 2. Log data for testing (or send to your API/Email service)
-  console.log("Form Submission Received:", data);
+        e.preventDefault();
 
-  // 3. Show the success state
-  setIsSubmitted(true);
-  
-  // 4. Optional: Scroll to the top of the card so they see the success message
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-};
+        // 1. Capture the data from the form
+        const formData = new FormData(e.currentTarget);
+        const data = Object.fromEntries(formData.entries());
+
+        emailjs.send(
+            import.meta.env.VITE_EMAIL_SERVICE_ID,
+            import.meta.env.VITE_EMAIL_TEMPLATE_ID,
+            data,
+            import.meta.env.VITE_EMAIL_PUBLIC_KEY
+        )
+            .then(() => {
+                // 2. Log data for testing (or send to your API/Email service)
+                console.log("Form Submission Received:", data);
+
+                // 3. Show the success state
+                setIsSubmitted(true);
+
+                setFormData({
+                    name: "",
+                    email: "",
+                    contactNo: "",
+                    message: "",
+                });
+
+            }
+            )
+            .catch((error) => {
+                console.error("Error sending email:", error);
+            });
+
+
+
+        // 4. Optional: Scroll to the top of the card so they see the success message
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
     return (
         <>
             <section className="bg-slate-100 py-16 md:py-24">
@@ -71,23 +108,39 @@ export function Contact() {
                                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                                 <div className="space-y-2">
                                                     <label className="text-sm font-semibold text-slate-700" htmlFor="name">Full Name</label>
-                                                    <input 
-                                                    id="name" 
-                                                    className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" 
-                                                    placeholder="Enter Name" required />
+                                                    <input
+                                                        id="name"
+                                                        name="name"
+                                                        type="text"
+                                                        onChange={handleChanges}
+                                                        className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none"
+                                                        placeholder="Enter Name" required />
                                                 </div>
                                                 <div className="space-y-2">
                                                     <label className="text-sm font-semibold text-slate-700" htmlFor="email">Email Address</label>
-                                                    <input id="email" type="email" className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your email" required />
+                                                    <input
+                                                        id="email"
+                                                        name="email"
+                                                        onChange={handleChanges}
+                                                        type="email"
+                                                        className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your email" required />
                                                 </div>
                                             </div>
-                                            <div className="space-y-2">
-                                                <label className="text-sm font-semibold text-slate-700" htmlFor="company">Company Name</label>
-                                                <input id="company" className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
+                                            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                                                <div className="space-y-2">
+                                                    <label className="text-sm font-semibold text-slate-700" htmlFor="company">Company Name</label>
+                                                    <input id="company" name="company" onChange={handleChanges} className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
+                                                </div>
+                                                <div className="space-y-2">
+                                                    <label className="text-sm font-semibold text-slate-700" htmlFor="contactNo">Contact No</label>
+                                                    <input id="contactNo" name="contactNo" onChange={handleChanges} className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
+                                                </div>
+
                                             </div>
                                             <div className="space-y-2">
                                                 <label className="text-sm font-semibold text-slate-700" htmlFor="message">How can we help?</label>
-                                                <textarea id="message" className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none min-h-[100px]" placeholder="Tell us about your project or request product samples..." required />
+                                                <textarea id="message" onChange={handleChanges} className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none min-h-[100px]" placeholder="Tell us about your project or request product samples..." required />
                                             </div>
                                             <button type="submit" className="w-full md:w-auto px-10 py-3 bg-brand-blue text-white font-bold rounded-lg hover:bg-brand-blue-dark shadow-lg transition-all">
                                                 Submit Request
