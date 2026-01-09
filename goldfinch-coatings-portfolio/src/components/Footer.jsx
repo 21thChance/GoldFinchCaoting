@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { NAV_LINKS } from "../Containts"
 import { COMPANY_DETAILS } from "../Containts";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { DockIcon, Mail, MapPin, Phone } from "lucide-react";
 
 export function Footer() {
     return (
@@ -31,7 +31,7 @@ export function Footer() {
                                 <li key={link.href}>
                                     <Link
                                         to={link.href}
-                                        className="text-sm text-slate-500 hover:text-brand-gold transition-colors"
+                                        className="text-sm text-slate-500 hover:underline hover:text-brand-gold transition-colors"
                                     >
                                         {link.label}
                                     </Link>
@@ -55,6 +55,10 @@ export function Footer() {
                             <li className="flex items-center gap-3">
                                 <Mail className="h-5 w-5 text-brand-red shrink-0" />
                                 <span className="text-sm text-slate-500">{COMPANY_DETAILS.email}</span>
+                            </li>
+                            <li className="flex items-center gap-3">
+                                <DockIcon className="h-5 w-5 text-brand-red shrink-0" />
+                                <span className="text-sm text-slate-500">GST No : {COMPANY_DETAILS.GST_No}</span>
                             </li>
                         </ul>
                     </div>

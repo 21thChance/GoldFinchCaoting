@@ -1,10 +1,11 @@
 export const COMPANY_DETAILS = {
-name: 'Goldfinch Coatings',
+  name: 'Goldfinch Coatings',
   tagline: 'Specialty Industrial Coatings for Performance & Protection',
   established: '2024',
   location: 'Pune – Gat no.90, jadhav wasti chimbali, tal, dist, Khed, Maharashtra 412105',
   email: 'info@goldfinchcoatings.com',
   phone: '+91 902 156 6322',
+  GST_No: '27AWHPD3176B1ZV'
 }
 
 export const NAV_LINKS = [
@@ -12,15 +13,15 @@ export const NAV_LINKS = [
   { href: "/about", label: "About" },
   { href: "/products", label: "Products" },
   { href: "/applications", label: "Applications" },
-  
+
 ];
 
 export const LEADERSHIP = {
   name: 'Prashant R. Dalvi',
-  qualification: 'B.Tech in Chemical Technology (Surface Coating Technology)',
+  qualification: 'Specialized in Surface Coating Technology (Chemical Technology)',
   experience: '13+ years',
   previousCompanies: ['Nippon Paints', 'Kansai Nerolac'],
-  bio: 'With over 13 years of expertise in surface coating technology and a specialized degree in Chemical Technology, Prashant brings deep technical knowledge and industry experience from leading paint manufacturers to Goldfinch Coatings.',
+  bio: 'With over 13 years of expertise in surface coating technology and a specialized in Chemical Technology, Prashant brings deep technical knowledge and industry experience from leading paint manufacturers to Goldfinch Coatings.',
 };
 
 export const APPLICATIONS = [
@@ -28,12 +29,12 @@ export const APPLICATIONS = [
     id: 'heavy-machinery',
     title: 'Heavy Machinery & Structural Steel',
     description: 'High-performance coatings designed to withstand harsh industrial environments, providing superior corrosion protection and durability for heavy equipment and structural applications.',
-    image: '',
-    products: ['PU Primer', 'Epoxy Primer', 'PU Topcoats'],
+    image: '/images/Applications/Heavy_Machinery_Structural_Steel.png',
+    products: ['PU Primer', 'Epoxy Primer', 'PU Topcoats','Quick Drying Enamel'],
   },
   {
     id: 'general-industrial',
-    title: 'General Industrial Fabrication',
+    title: 'General Industrial Fabrication (Agro, Auto, Electrical)',
     description: 'Versatile coating solutions for diverse industrial manufacturing needs, from small components to large fabricated structures, ensuring lasting protection and professional finish.',
     image: '',
     products: ['PU Systems', 'Quick Drying Enamel', 'Solid Colors'],
@@ -42,7 +43,7 @@ export const APPLICATIONS = [
     id: 'furniture-wood',
     title: 'Furniture & Wood Finishes',
     description: 'Premium wood coatings delivering exceptional aesthetic appeal and protection for residential, commercial, and hospitality furniture applications.',
-    image: '',
+    image: '/images/Applications/furniture-wood.png',
     products: ['PU Topcoats (Matte/Satin/Gloss)', 'Custom Colors', 'Special Effects'],
   },
   {
@@ -75,4 +76,207 @@ export const WHY_CHOOSE_US = [
     description: 'Flexible approach to meet unique project requirements with custom color matching and product formulation capabilities.',
     icon: 'Zap',
   },
+];
+
+export const CATEGORIES = [
+  "All Products",
+  "Polyurethane (PU) Systems",
+  "Epoxy Systems",
+  "Fast Drying",
+  "Color & Special Effects",
+  "Art Resins",
+  "Polyester Putty",
+  "Spray Products",
+
+
+]
+
+export const PRODUCTS = [
+  // Polyurethane (PU) Systems
+  {
+    id: 'pu-primer',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Primer',
+    description: 'High-performance polyurethane primer for superior adhesion and corrosion protection on metal substrates.',
+    applications: ['Metal preparation', 'Industrial equipment', 'Structural steel'],
+    features: ['Excellent adhesion', 'Corrosion resistance', 'Fast drying', 'Easy sanding'],
+  },
+  {
+    id: 'pu-topcoat-gloss',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Topcoat - High Gloss',
+    description: 'Premium polyurethane topcoat delivering exceptional gloss retention and weather resistance.',
+    applications: ['Machinery', 'Automotive parts', 'Industrial equipment'],
+    features: ['High gloss finish', 'UV resistance', 'Chemical resistance', 'Long-lasting durability'],
+  },
+  {
+    id: 'pu-topcoat-matte',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Topcoat - Matte',
+    description: 'Sophisticated matte finish polyurethane coating for modern industrial aesthetics.',
+    applications: ['Contemporary furniture', 'Industrial design', 'Architectural elements'],
+    features: ['Smooth matte finish', 'Fingerprint resistant', 'Easy to clean', 'Durable protection'],
+  },
+  {
+    id: 'pu-topcoat-satin',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Topcoat - Satin',
+    description: 'Balanced satin finish combining elegance with practical performance.',
+    applications: ['Wood furniture', 'Metal fabrication', 'General industrial use'],
+    features: ['Elegant satin finish', 'Good scratch resistance', 'Easy maintenance', 'Versatile application'],
+  },
+  {
+    id: 'pu-base-coat',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Base Coat',
+    description: 'High-performance polyurethane base coat formulated to provide excellent adhesion and uniform color foundation.',
+    applications: ['Metal substrates', 'Wood surfaces', 'Industrial components'],
+    features: ['Strong adhesion', 'Smooth base layer', 'Compatible with PU topcoats'],
+  },
+  {
+    id: 'pu-clear-coat',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Clear Coat',
+    description: 'Transparent polyurethane clear coat delivering superior gloss, protection, and weather resistance.',
+    applications: ['Automotive parts', 'Furniture', 'Decorative finishes'],
+    features: ['High transparency', 'UV resistance', 'Scratch resistance', 'Long-lasting protection'],
+  },
+  {
+    id: 'pu-metallic-shade',
+    category: 'Polyurethane (PU) Systems',
+    name: 'PU Metallic Shades',
+    description: 'Polyurethane-based metallic shades designed to achieve premium metallic visual effects.',
+    applications: ['Decorative furniture', 'Architectural elements', 'Special effect coatings'],
+    features: ['Rich metallic finish', 'Uniform appearance', 'Custom shade availability'],
+  },
+
+
+  // Epoxy Systems
+  {
+    id: '2k-epoxy-primer',
+    category: 'Epoxy Systems',
+    name: '2K Epoxy Primer',
+    description: 'Two-component epoxy primer providing outstanding adhesion and anti-corrosive properties.',
+    applications: ['Heavy machinery', 'Marine equipment', 'Structural steel', 'Industrial tanks'],
+    features: ['Superior adhesion', 'Excellent corrosion protection', 'Chemical resistance', 'High build'],
+  },
+  {
+    id: '1k-epoxy-primer',
+    category: 'Epoxy Systems',
+    name: '1K Epoxy Primer',
+    description: 'Single-component epoxy primer offering reliable adhesion and corrosion protection for industrial applications.',
+    applications: ['Heavy machinery', 'Structural steel', 'Industrial tanks'],
+    features: ['Superior adhesion', 'Corrosion protection', 'High build'],
+  },
+  {
+    id: 'pigment-paste',
+    category: 'Epoxy Systems',
+    name: 'Pigment Pastes',
+    description: 'Concentrated pigment pastes for custom color development in epoxy and polyurethane systems.',
+    applications: ['Custom color matching', 'Special effects', 'Industrial color systems'],
+    features: ['High concentration', 'Excellent dispersion', 'Wide color range', 'Compatible with PU/Epoxy'],
+  },
+
+  // Fast Drying Products
+  {
+    id: 'fast-acrylic',
+    category: 'Fast Drying',
+    name: 'Fast Drying Acrylic',
+    description: 'Fast-curing acrylic coating designed for quick turnaround industrial and maintenance applications.',
+    applications: ['Maintenance painting', 'Quick repairs', 'Industrial components'],
+    features: ['Rapid curing', 'Good gloss retention', 'Weather resistance'],
+  },
+  {
+    id: 'quick-dry-enamel',
+    category: 'Fast Drying',
+    name: 'Quick Drying Enamel',
+    description: 'Rapid-drying synthetic enamel for quick turnaround projects.',
+    applications: ['Maintenance painting', 'Quick repairs', 'Touch-ups', 'General industrial'],
+    features: ['Rapid drying', 'Good coverage', 'Brush/spray application', 'Cost-effective'],
+  },
+
+  // Color & Special Effects
+  {
+    id: 'solid-colors',
+    category: 'Color & Special Effects',
+    name: 'Solid Colors',
+    description: 'Comprehensive range of solid color options for industrial and decorative applications.',
+    applications: ['Industrial equipment', 'Furniture', 'Architectural elements'],
+    features: ['Wide color palette', 'Consistent quality', 'Color matching available', 'Standard and custom'],
+  },
+  {
+    id: 'metallic-finishes',
+    category: 'Color & Special Effects',
+    name: 'Metallic Finishes',
+    description: 'Premium metallic effect coatings for distinctive visual appeal.',
+    applications: ['Decorative furniture', 'Architectural features', 'Automotive components'],
+    features: ['Rich metallic effect', 'Uniform appearance', 'Multiple metal tones', 'Durable finish'],
+  },
+  {
+    id: 'aluminum-pearl',
+    category: 'Color & Special Effects',
+    name: 'Aluminum & Pearl Pigments',
+    description: 'Specialized aluminum and pearl effect pigments for unique finishes.',
+    applications: ['Decorative glass', 'Premium furniture', 'Architectural coatings', 'Special effects'],
+    features: ['Brilliant effects', 'High quality pigments', 'Weather resistant', 'Versatile application'],
+  },
+  {
+    id: 'custom-color-dev',
+    category: 'Color & Special Effects',
+    name: 'Custom Color Development',
+    description: 'Bespoke color matching and development service for unique project requirements.',
+    applications: ['Brand matching', 'Architectural specification', 'Special projects'],
+    features: ['Precise color matching', 'Technical support', 'Sample development', 'Quality assurance'],
+  },
+
+  //Art Resins
+
+  {
+    id: 'art-resin-2-1',
+    category: 'Art Resins',
+    name: 'Art Resin 2:1',
+    description: 'Two-component art resin system with a 2:1 mixing ratio, designed for high clarity, smooth flow, and durable decorative finishes.',
+    applications: ['Decorative surfaces', 'Art panels', 'Table tops'],
+    features: ['High clarity', 'UV resistance', 'Smooth leveling', 'Easy mixing ratio'],
+  },
+  {
+    id: 'art-resin-3-1',
+    category: 'Art Resins',
+    name: 'Art Resin 3:1',
+    description: 'Three-component art resin system with a 3:1 mixing ratio, offering enhanced hardness and long-lasting surface protection.',
+    applications: ['Premium art applications', 'Decorative furniture', 'Protective coatings'],
+    features: ['Excellent hardness', 'Gloss retention', 'Low yellowing', 'Durable finish'],
+  },
+
+  // Polyster Putty
+
+  {
+    id: 'lightweight-body-filler',
+    category: 'Polyester Putty',
+    name: 'Lightweight Body Filler',
+    description: 'Lightweight polyester body filler formulated for easy application, smooth sanding, and efficient surface leveling.',
+    applications: ['Automotive repair', 'Surface leveling', 'Dent filling'],
+    features: ['Low density', 'Easy sanding', 'Strong adhesion', 'Smooth finish'],
+  },
+  {
+    id: 'polisher-putty',
+    category: 'Polyester Putty',
+    name: 'Polisher Putty',
+    description: 'Fine finishing putty designed to eliminate minor surface imperfections before topcoat application.',
+    applications: ['Final surface preparation', 'Automotive refinishing', 'Industrial finishing'],
+    features: ['Ultra-smooth finish', 'Easy application', 'Quick curing'],
+  },
+
+  // Spray Products
+  {
+  id: 'aerofast-aerosol',
+  category: 'Spray Products',
+  name: 'AEROFAST Aerosol Spray',
+  description: 'Ready-to-use aerosol spray coating offering convenience, consistent spray pattern, and fast drying performance.',
+  applications: ['Touch-ups', 'Maintenance work', 'Small components'],
+  features: ['Easy application', 'Uniform spray', 'Fast drying', 'Portable solution'],
+},
+
+
+
 ];

@@ -1,6 +1,6 @@
 import * as React from "react";
-import { Link, useLocation } from "react-router-dom"; 
-import { Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
+import { Menu, Phone, PhoneCall, X } from "lucide-react";
 import { NAV_LINKS } from "../Containts";
 
 
@@ -14,7 +14,7 @@ export function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 w-full bg-white/50  bg-background/95 backdrop-blur">
-  <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto px-5 sm:px-6 lg:px-4">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-2">
@@ -33,20 +33,19 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   to={link.href}
-                  className={`text-sm font-semibold transition-colors hover:text-brand-blue ${
-                    pathname === link.href ? "text-brand-blue" : "text-slate-600"
-                  }`}
+                  className={`text font-bold transition-colors hover:underline hover:text-brand-blue ${pathname === link.href ? "text-brand-blue" : "text-slate-600"
+                    }`}
                 >
                   {link.label}
                 </Link>
               ))}
-              
+
               {/* Manual Button Styling (Standard Tailwind v4) */}
-              <Link 
-                to="/contact" 
-                className="bg-brand-gold hover:bg-brand-gold-dark text-slate-800 font-bold py-2 px-4 rounded-md transition-colors"
+              <Link
+                to="/contact"
+                className=" flex bg-brand-blue hover:bg-brand-blue-dark text-white font-bold py-2 px-4 rounded-md transition-colors"
               >
-                Get Consultation
+                Get Consultation<PhoneCall height={20} />
               </Link>
             </div>
           </div>
@@ -72,23 +71,22 @@ export function Navbar() {
               key={link.href}
               to={link.href}
               onClick={() => setIsOpen(false)}
-              className={`block rounded-md px-3 py-2 text-base font-medium transition-colors ${
-                pathname === link.href
+              className={`block rounded-md px-3 py-2 text-base font-medium transition-colors ${pathname === link.href
                   ? "bg-brand-blue text-white"
-                  : "text-slate-600 hover:bg-slate-100 hover:text-brand-blue"
-              }`}
+                  : "text-slate-600 hover:bg-slate-100 hover:text-brand-blue "
+                }`}
             >
               {link.label}
             </Link>
           ))}
           <div className="pt-4 pb-2 px-3">
-             <Link 
-                to="/contact" 
-                onClick={() => setIsOpen(false)}
-                className="block w-full text-center bg-brand-gold hover:bg-brand-gold-dark text-slate-900 font-bold py-3 rounded-md transition-colors"
-              >
-                Get Consultation
-              </Link>
+            <Link
+              to="/contact"
+              onClick={() => setIsOpen(false)}
+              className="block w-full text-center bg-brand-blue hover:bg-brand-blue-dark text-slate-50 font-bold py-3 rounded-md transition-colors"
+            >
+              Get Consultation
+            </Link>
           </div>
         </div>
       </div>

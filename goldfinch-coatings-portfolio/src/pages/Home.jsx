@@ -6,11 +6,21 @@ export function Home() {
         <>
 
             <section className="relative overflow-hidden bg-brand-blue py-20 text-white md:py-32 h-[600px] flex items-center" >
-                <div className="absolute inset-0 z-0 opacity-10">
-                    <img src="\images\Industrial_paint_manufacturing_atGoldfinchCoatings.png"
+                <div className="absolute inset-0 z-0 opacity-50">
+                    {/* <img src="\images\Industrial_paint_manufacturing_atGoldfinchCoatings.png"
                         alt="Industrial backgroung"
                         className="h-full w-full object-cover"
-                    />
+                    /> */}
+                    <video
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        className="absolute top-0 left-0 w-full h-full object-cover z-0"
+                    >
+                        <source src="/images/Paint_Drops_Video_Generation.mp4" type="video/mp4" />
+                        {/* If you have a hosted link, use it here: src="https://example.com/video.mp4" */}
+                    </video>
                 </div>
 
                 <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 ">
@@ -20,7 +30,7 @@ export function Home() {
                             {COMPANY_DETAILS.tagline}
                         </h1>
                         <p className="mt-6 text-pretty tracking-tight text-lg text-white/90 sm:text-2xl">
-                            Specialized high-performance coating solutions for industrial, wood, and glass applications. Engineering protection through technical excellence.
+                            Specialized high-performance coating solutions for Industrial, Wood, and Glass applications. Engineering protection through technical excellence.
                         </p>
                         <div className="mt-10 flex flex-wrap gap-4">
                             <Link
@@ -126,7 +136,7 @@ export function Home() {
                             <img
                                 src="/images/industrial-coating-quality-test.png" // Note the /images/ path
                                 alt="Technical Quality Assurance"
-                                className="w-full h-full"
+                                className="w-full h-full transition-transform duration-500 hover:scale-105"
                             />
                             {/* Decorative Overlay */}
                             {/* <div className="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-2xl" /> */}
