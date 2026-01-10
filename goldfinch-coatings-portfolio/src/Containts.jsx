@@ -29,28 +29,31 @@ export const APPLICATIONS = [
     id: 'heavy-machinery',
     title: 'Heavy Machinery & Structural Steel',
     description: 'High-performance coatings designed to withstand harsh industrial environments, providing superior corrosion protection and durability for heavy equipment and structural applications.',
-    image: '/images/Applications/Heavy_Machinery_Structural_Steel.png',
-    products: ['PU Primer', 'Epoxy Primer', 'PU Topcoats','Quick Drying Enamel'],
+    image: [
+      '/images/Applications/Heavy_Machinery_Structural_Steel.png',
+      '/images/Applications/Heavy_Machinery_Structural_Steel_2.png'
+    ],
+    products: ['PU Primer', 'Epoxy Primer', 'PU Topcoats', 'Quick Drying Enamel'],
   },
   {
     id: 'general-industrial',
     title: 'General Industrial Fabrication (Agro, Auto, Electrical)',
     description: 'Versatile coating solutions for diverse industrial manufacturing needs, from small components to large fabricated structures, ensuring lasting protection and professional finish.',
-    image: '',
+    image: [''],
     products: ['PU Systems', 'Quick Drying Enamel', 'Solid Colors'],
   },
   {
     id: 'furniture-wood',
     title: 'Furniture & Wood Finishes',
     description: 'Premium wood coatings delivering exceptional aesthetic appeal and protection for residential, commercial, and hospitality furniture applications.',
-    image: '/images/Applications/furniture-wood.png',
+    image: ['/images/Applications/furniture-wood.png'],
     products: ['PU Topcoats (Matte/Satin/Gloss)', 'Custom Colors', 'Special Effects'],
   },
   {
     id: 'glass-decorative',
     title: 'Decorative & Functional Glass Panels',
     description: 'Specialized glass coatings for architectural and decorative applications, combining visual impact with functional performance.',
-    image: '',
+    image: [''],
     products: ['Aluminum & Pearl Pigments', 'Custom Color Development', 'Special Effects'],
   },
 ];
@@ -269,14 +272,33 @@ export const PRODUCTS = [
 
   // Spray Products
   {
-  id: 'aerofast-aerosol',
-  category: 'Spray Products',
-  name: 'AEROFAST Aerosol Spray',
-  description: 'Ready-to-use aerosol spray coating offering convenience, consistent spray pattern, and fast drying performance.',
-  applications: ['Touch-ups', 'Maintenance work', 'Small components'],
-  features: ['Easy application', 'Uniform spray', 'Fast drying', 'Portable solution'],
-},
+    id: 'aerofast-aerosol',
+    category: 'Spray Products',
+    name: 'AEROFAST Aerosol Spray',
+    description: 'Ready-to-use aerosol spray coating offering convenience, consistent spray pattern, and fast drying performance.',
+    applications: ['Touch-ups', 'Maintenance work', 'Small components'],
+    features: ['Easy application', 'Uniform spray', 'Fast drying', 'Portable solution'],
+  },
 
 
 
 ];
+
+ export const partners = [
+    {
+      name: "Partner One",
+      logo: "/images/partners/partner-1.png",
+    },
+    {
+      name: "Partner Two",
+      logo: "/images/partners/partner-2.png",
+    },
+    {
+      name: "Partner Three",
+      logo: "/images/partners/partner-3.png",
+    },
+    {
+      name: "Partner Four",
+      logo: "/images/partners/partner-4.png",
+    },
+  ];
