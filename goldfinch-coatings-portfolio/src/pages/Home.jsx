@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { APPLICATIONS, COMPANY_DETAILS, WHY_CHOOSE_US } from '../Containts'
+import { APPLICATIONS, COMPANY_DETAILS, partners, WHY_CHOOSE_US } from '../Containts'
 import { ArrowRight, MapPin, Shield, Users, Zap } from 'lucide-react'
 export function Home() {
     return (
@@ -26,10 +26,10 @@ export function Home() {
                 <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 ">
                     <div className='max-w-3xl'>
 
-                        <h1 className='text-balance text-4xl font font-extrabold tracking-tight sm:text-5xl lg:text-6xl text-white'>
+                        <h1 className='text-balance text-4xl  font-extrabold tracking-tight  sm:text-5xl lg:text-6xl text-white'>
                             {COMPANY_DETAILS.tagline}
                         </h1>
-                        <p className="mt-6 text-pretty tracking-tight text-lg text-white/90 sm:text-2xl">
+                        <p className="mt-6 text-pretty tracking-tight text-lg font-semibold text-white/90 sm:text-2xl">
                             Specialized high-performance coating solutions for Industrial, Wood, and Glass applications. Engineering protection through technical excellence.
                         </p>
                         <div className="mt-10 flex flex-wrap gap-4">
@@ -142,6 +142,35 @@ export function Home() {
                             {/* <div className="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-2xl" /> */}
                         </div>
 
+                    </div>
+                </div>
+            </section>
+            <section className="py-10 bg-slate-100 border-t border-slate-200">
+                <div className="max-w-7xl mx-auto px-8">
+                    {/* Heading */}
+                    <div className="text-center mb-12">
+                        <h2 className="text-3xl font-bold text-slate-900">
+                            Our Business Partners
+                        </h2>
+                        <p className="mt-3 text-slate-600 max-w-2xl mx-auto">
+                            Collaborating with trusted partners to deliver reliable and
+                            high-performance coating solutions.
+                        </p>
+                    </div>
+
+                    {/* Partner Logos */}
+                    <div className="relative w-full overflow-hidden marquee-mask">
+                        <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
+                            {[...partners, ...partners].map((partner, index) => (
+                                <div key={index} className="flex items-center justify-center px-24">
+                                    <img
+                                        src={partner.logo}
+                                        alt={partner.name}
+                                        className="h-25 object-contain opacity-100 transition-all duration-300"  
+                                    />
+                                </div>
+                            ))}
+                        </div>
                     </div>
                 </div>
             </section>
