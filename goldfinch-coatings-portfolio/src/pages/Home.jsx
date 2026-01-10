@@ -64,7 +64,7 @@ export function Home() {
                                 {/* Image Container */}
                                 <div className="relative aspect-4/3 w-full overflow-hidden">
                                     <img
-                                        src={app.image || "/images/placeholder.svg"}
+                                        src={app.image[0] || "/images/placeholder.svg"}
                                         alt={app.title}
                                         className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
                                     />
