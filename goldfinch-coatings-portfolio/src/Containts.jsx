@@ -39,23 +39,57 @@ export const APPLICATIONS = [
     id: 'general-industrial',
     title: 'General Industrial Fabrication (Agro, Auto, Electrical)',
     description: 'Versatile coating solutions for diverse industrial manufacturing needs, from small components to large fabricated structures, ensuring lasting protection and professional finish.',
-    image: [''],
+
+    image: ['/images/Applications/General_Industrial_Fabrication_3.png',
+      '/images/Applications/General_Industrial_Fabrication_2.png',
+      '/images/Applications/carPaints.png'
+    ],
     products: ['PU Systems', 'Quick Drying Enamel', 'Solid Colors'],
   },
   {
     id: 'furniture-wood',
     title: 'Furniture & Wood Finishes',
     description: 'Premium wood coatings delivering exceptional aesthetic appeal and protection for residential, commercial, and hospitality furniture applications.',
-    image: ['/images/Applications/furniture-wood.png'],
+    image: [
+      '/images/Applications/furniture-wood.png',
+      '/images/Applications/furniture_wood.jpeg',
+    ],
     products: ['PU Topcoats (Matte/Satin/Gloss)', 'Custom Colors', 'Special Effects'],
   },
   {
     id: 'glass-decorative',
     title: 'Decorative & Functional Glass Panels',
-    description: 'Specialized glass coatings for architectural and decorative applications, combining visual impact with functional performance.',
-    image: [''],
-    products: ['Aluminum & Pearl Pigments', 'Custom Color Development', 'Special Effects'],
+    description:
+    'Decorative and functional coating solutions for glass substrates, including resin-based systems and specialty finishes, enhancing visual appeal and protective performance.',
+    image: ['/images/Applications/FunctionalPanels.png','/images/Applications/FunctionalPanels2.png','/images/Applications/backPaintedGlass.jpg','/images/Applications/ArtResin.jpg'],
+     products: [
+    'Glass Coatings',
+    'Art Resin 2:1',
+    'Art Resin 3:1',
+    'Aluminum & Pearl Pigments',
+    'Custom Color Development',
+  ],
   },
+
+  // Toys Paints
+  {
+  id: "toys-paint",
+  title: "Toy Paints & Child-Safe Coatings",
+  description:
+    "Specialized coating solutions developed for toy and play equipment applications, focusing on smooth finish, vibrant colors, and suitability for child-safe manufacturing requirements.",
+  image: [
+    "/images/Applications/toysPaint.png"
+  
+  ],
+  products: [
+    "PU Basecoat",
+    "PU Topcoat",
+    "Solid Colors",
+    "Custom Color Development",
+  ],
+},
+
+
 ];
 
 export const WHY_CHOOSE_US = [
@@ -131,7 +165,7 @@ export const PRODUCTS = [
   {
     id: 'pu-base-coat',
     category: 'Polyurethane (PU) Systems',
-    name: 'PU Base Coat',
+    name: 'PU Basecoat',
     description: 'High-performance polyurethane base coat formulated to provide excellent adhesion and uniform color foundation.',
     applications: ['Metal substrates', 'Wood surfaces', 'Industrial components'],
     features: ['Strong adhesion', 'Smooth base layer', 'Compatible with PU topcoats'],
@@ -284,21 +318,21 @@ export const PRODUCTS = [
 
 ];
 
- export const partners = [
-    {
-      name: "Partner One",
-      logo: "/images/partners/partner-1.png",
-    },
-    {
-      name: "Partner Two",
-      logo: "/images/partners/partner-2.png",
-    },
-    {
-      name: "Partner Three",
-      logo: "/images/partners/partner-3.png",
-    },
-    {
-      name: "Partner Four",
-      logo: "/images/partners/partner-4.png",
-    },
-  ];
+export const partners = [
+  {
+    name: "UNO Minda",
+    logo: "/images/partners/Uno_Minda.png",
+  },
+  {
+    name: "klassic Wheel",
+    logo: "/images/partners/klassicwheels.png",
+  },
+  {
+    name: "GC Heavy Industries",
+    logo: "/images/partners/gcheavyindustries.png",
+  },
+  {
+    name: "Diam Display",
+    logo: "/images/partners/diam.png",
+  },
+];

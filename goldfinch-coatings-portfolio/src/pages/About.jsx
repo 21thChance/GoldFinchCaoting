@@ -14,9 +14,8 @@ export function About() {
 
                 <div className="container relative mx-auto px-4 sm:px-6 lg:px-8 ">
                     <h1 className="text-balance text-4xl font font-extrabold tracking-tight sm:text-5xl lg:text-7xl text-brand-gold">About Goldfinch Coatings</h1>
-                    <p className="mt-6 text-pretty tracking-tight text-lg text-white sm:text-2xl">
-                        Established in {COMPANY_DETAILS.established}, we are a Pune-based specialty coatings manufacturer dedicated to
-                        technical excellence and industrial protection across diverse market segments. Our mission is to deliver high-performance, customized coating solutions that meet the evolving needs of our customers.
+                    <p className="mt-6  tracking-tight text-lg font-semibold max-w-3xl text-white sm:text-2xl">
+                        Established in {COMPANY_DETAILS.established}, we are a Pune-based specialty coatings manufacturer dedicated to technical excellence and industrial protection across diverse market segments. Our mission is to deliver high-performance, customized coating solutions that meet the evolving needs of our customers.
                     </p>
                 </div>
                 <div className="mt-8 flex justify-center">
