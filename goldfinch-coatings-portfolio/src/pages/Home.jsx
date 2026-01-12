@@ -18,7 +18,7 @@ export function Home() {
                         playsInline
                         className="absolute top-0 left-0 w-full h-full object-cover z-0"
                     >
-                        <source src="/images/Paint_Drops_Video_Generation.mp4" type="video/mp4" />
+                        <source src="/videos/Paint_Drops_Video_Generation.mp4" type="video/mp4" />
                         {/* If you have a hosted link, use it here: src="https://example.com/video.mp4" */}
                     </video>
                 </div>
@@ -162,11 +162,11 @@ export function Home() {
                     <div className="relative w-full overflow-hidden marquee-mask">
                         <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
                             {[...partners, ...partners].map((partner, index) => (
-                                <div key={index} className="flex items-center justify-center px-24">
+                                <div key={index} className="flex items-center justify-center px-25">
                                     <img
                                         src={partner.logo}
                                         alt={partner.name}
-                                        className="h-25 object-contain opacity-100 transition-all duration-300"  
+                                        className="h-25 object-contain opacity-100 transition-all duration-300"
                                     />
                                 </div>
                             ))}

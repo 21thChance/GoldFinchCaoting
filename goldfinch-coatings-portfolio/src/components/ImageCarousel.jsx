@@ -13,14 +13,14 @@ export function ImageCarousel ({images,interval = 3000}){
 
 
     return(
-        <div className="w-full h-100 overflow-hidden rounded-lg">
+        <div className="w-full h- overflow-hidden rounded-lg">
       {images.map((img, index) => (
         <img
           key={index}
           src={img}
           alt="Application"
           className={`
-            absolute inset-0 w-full h-full object-cover
+            absolute inset-0 w-full h-full 
             transition-opacity duration-700 hover:scale-105
             ${index === current ? "opacity-100" : "opacity-0"}
           `}
