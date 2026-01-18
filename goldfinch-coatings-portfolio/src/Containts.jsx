@@ -16,6 +16,13 @@ export const NAV_LINKS = [
 
 ];
 
+export const SOCIAL_LINKS = {
+  linkedin: "",
+  Facebook: "",
+  instagram: "",
+
+}
+
 export const LEADERSHIP = {
   name: 'Prashant R. Dalvi',
   qualification: 'Specialized in Surface Coating Technology (Chemical Technology)',
@@ -60,34 +67,34 @@ export const APPLICATIONS = [
     id: 'glass-decorative',
     title: 'Decorative & Functional Glass Panels',
     description:
-    'Decorative and functional coating solutions for glass substrates, including resin-based systems and specialty finishes, enhancing visual appeal and protective performance.',
-    image: ['/images/Applications/FunctionalPanels.png','/images/Applications/FunctionalPanels2.png','/images/Applications/backPaintedGlass.jpg','/images/Applications/ArtResin.jpg'],
-     products: [
-    'Glass Coatings',
-    'Art Resin 2:1',
-    'Art Resin 3:1',
-    'Aluminum & Pearl Pigments',
-    'Custom Color Development',
-  ],
+      'Decorative and functional coating solutions for glass substrates, including resin-based systems and specialty finishes, enhancing visual appeal and protective performance.',
+    image: ['/images/Applications/FunctionalPanels.png', '/images/Applications/FunctionalPanels2.png', '/images/Applications/backPaintedGlass.jpg', '/images/Applications/ArtResin.jpg'],
+    products: [
+      'Glass Coatings',
+      'Art Resin 2:1',
+      'Art Resin 3:1',
+      'Aluminum & Pearl Pigments',
+      'Custom Color Development',
+    ],
   },
 
   // Toys Paints
   {
-  id: "toys-paint",
-  title: "Toy Paints & Child-Safe Coatings",
-  description:
-    "Specialized coating solutions developed for toy and play equipment applications, focusing on smooth finish, vibrant colors, and suitability for child-safe manufacturing requirements.",
-  image: [
-    "/images/Applications/toysPaint.png"
-  
-  ],
-  products: [
-    "PU Basecoat",
-    "PU Topcoat",
-    "Solid Colors",
-    "Custom Color Development",
-  ],
-},
+    id: "toys-paint",
+    title: "Toy Paints & Child-Safe Coatings",
+    description:
+      "Specialized coating solutions developed for toy and play equipment applications, focusing on smooth finish, vibrant colors, and suitability for child-safe manufacturing requirements.",
+    image: [
+      "/images/Applications/toysPaint.png"
+
+    ],
+    products: [
+      "PU Basecoat",
+      "PU Topcoat",
+      "Solid Colors",
+      "Custom Color Development",
+    ],
+  },
 
 
 ];
@@ -137,6 +144,7 @@ export const PRODUCTS = [
     description: 'High-performance polyurethane primer for superior adhesion and corrosion protection on metal substrates.',
     applications: ['Metal preparation', 'Industrial equipment', 'Structural steel'],
     features: ['Excellent adhesion', 'Corrosion resistance', 'Fast drying', 'Easy sanding'],
+    images: ['']
   },
   {
     id: 'pu-topcoat-gloss',
@@ -145,6 +153,7 @@ export const PRODUCTS = [
     description: 'Premium polyurethane topcoat delivering exceptional gloss retention and weather resistance.',
     applications: ['Machinery', 'Automotive parts', 'Industrial equipment'],
     features: ['High gloss finish', 'UV resistance', 'Chemical resistance', 'Long-lasting durability'],
+    images: ['']
   },
   {
     id: 'pu-topcoat-matte',
@@ -153,6 +162,8 @@ export const PRODUCTS = [
     description: 'Sophisticated matte finish polyurethane coating for modern industrial aesthetics.',
     applications: ['Contemporary furniture', 'Industrial design', 'Architectural elements'],
     features: ['Smooth matte finish', 'Fingerprint resistant', 'Easy to clean', 'Durable protection'],
+    images: ['']
+
   },
   {
     id: 'pu-topcoat-satin',
@@ -161,6 +172,8 @@ export const PRODUCTS = [
     description: 'Balanced satin finish combining elegance with practical performance.',
     applications: ['Wood furniture', 'Metal fabrication', 'General industrial use'],
     features: ['Elegant satin finish', 'Good scratch resistance', 'Easy maintenance', 'Versatile application'],
+    images: ['']
+
   },
   {
     id: 'pu-base-coat',
@@ -169,6 +182,8 @@ export const PRODUCTS = [
     description: 'High-performance polyurethane base coat formulated to provide excellent adhesion and uniform color foundation.',
     applications: ['Metal substrates', 'Wood surfaces', 'Industrial components'],
     features: ['Strong adhesion', 'Smooth base layer', 'Compatible with PU topcoats'],
+    images: ['']
+
   },
   {
     id: 'pu-clear-coat',
@@ -177,6 +192,8 @@ export const PRODUCTS = [
     description: 'Transparent polyurethane clear coat delivering superior gloss, protection, and weather resistance.',
     applications: ['Automotive parts', 'Furniture', 'Decorative finishes'],
     features: ['High transparency', 'UV resistance', 'Scratch resistance', 'Long-lasting protection'],
+    images: ['']
+
   },
   {
     id: 'pu-metallic-shade',
@@ -185,6 +202,8 @@ export const PRODUCTS = [
     description: 'Polyurethane-based metallic shades designed to achieve premium metallic visual effects.',
     applications: ['Decorative furniture', 'Architectural elements', 'Special effect coatings'],
     features: ['Rich metallic finish', 'Uniform appearance', 'Custom shade availability'],
+    images: ['']
+
   },
 
 
@@ -196,6 +215,8 @@ export const PRODUCTS = [
     description: 'Two-component epoxy primer providing outstanding adhesion and anti-corrosive properties.',
     applications: ['Heavy machinery', 'Marine equipment', 'Structural steel', 'Industrial tanks'],
     features: ['Superior adhesion', 'Excellent corrosion protection', 'Chemical resistance', 'High build'],
+    images: ['']
+
   },
   {
     id: '1k-epoxy-primer',
@@ -204,6 +225,8 @@ export const PRODUCTS = [
     description: 'Single-component epoxy primer offering reliable adhesion and corrosion protection for industrial applications.',
     applications: ['Heavy machinery', 'Structural steel', 'Industrial tanks'],
     features: ['Superior adhesion', 'Corrosion protection', 'High build'],
+    images: ['']
+
   },
   {
     id: 'pigment-paste',
@@ -212,6 +235,8 @@ export const PRODUCTS = [
     description: 'Concentrated pigment pastes for custom color development in epoxy and polyurethane systems.',
     applications: ['Custom color matching', 'Special effects', 'Industrial color systems'],
     features: ['High concentration', 'Excellent dispersion', 'Wide color range', 'Compatible with PU/Epoxy'],
+    images: ['']
+
   },
 
   // Fast Drying Products
@@ -222,6 +247,8 @@ export const PRODUCTS = [
     description: 'Fast-curing acrylic coating designed for quick turnaround industrial and maintenance applications.',
     applications: ['Maintenance painting', 'Quick repairs', 'Industrial components'],
     features: ['Rapid curing', 'Good gloss retention', 'Weather resistance'],
+    images: ['']
+
   },
   {
     id: 'quick-dry-enamel',
@@ -230,6 +257,8 @@ export const PRODUCTS = [
     description: 'Rapid-drying synthetic enamel for quick turnaround projects.',
     applications: ['Maintenance painting', 'Quick repairs', 'Touch-ups', 'General industrial'],
     features: ['Rapid drying', 'Good coverage', 'Brush/spray application', 'Cost-effective'],
+    images: ['']
+
   },
 
   // Color & Special Effects
@@ -240,6 +269,8 @@ export const PRODUCTS = [
     description: 'Comprehensive range of solid color options for industrial and decorative applications.',
     applications: ['Industrial equipment', 'Furniture', 'Architectural elements'],
     features: ['Wide color palette', 'Consistent quality', 'Color matching available', 'Standard and custom'],
+    images: ['']
+
   },
   {
     id: 'metallic-finishes',
@@ -248,6 +279,8 @@ export const PRODUCTS = [
     description: 'Premium metallic effect coatings for distinctive visual appeal.',
     applications: ['Decorative furniture', 'Architectural features', 'Automotive components'],
     features: ['Rich metallic effect', 'Uniform appearance', 'Multiple metal tones', 'Durable finish'],
+    images: ['']
+
   },
   {
     id: 'aluminum-pearl',
@@ -256,6 +289,8 @@ export const PRODUCTS = [
     description: 'Specialized aluminum and pearl effect pigments for unique finishes.',
     applications: ['Decorative glass', 'Premium furniture', 'Architectural coatings', 'Special effects'],
     features: ['Brilliant effects', 'High quality pigments', 'Weather resistant', 'Versatile application'],
+    images: ['']
+
   },
   {
     id: 'custom-color-dev',
@@ -264,6 +299,8 @@ export const PRODUCTS = [
     description: 'Bespoke color matching and development service for unique project requirements.',
     applications: ['Brand matching', 'Architectural specification', 'Special projects'],
     features: ['Precise color matching', 'Technical support', 'Sample development', 'Quality assurance'],
+    images: ['']
+
   },
 
   //Art Resins
@@ -275,6 +312,8 @@ export const PRODUCTS = [
     description: 'Two-component art resin system with a 2:1 mixing ratio, designed for high clarity, smooth flow, and durable decorative finishes.',
     applications: ['Decorative surfaces', 'Art panels', 'Table tops'],
     features: ['High clarity', 'UV resistance', 'Smooth leveling', 'Easy mixing ratio'],
+    images: ['']
+
   },
   {
     id: 'art-resin-3-1',
@@ -283,6 +322,8 @@ export const PRODUCTS = [
     description: 'Three-component art resin system with a 3:1 mixing ratio, offering enhanced hardness and long-lasting surface protection.',
     applications: ['Premium art applications', 'Decorative furniture', 'Protective coatings'],
     features: ['Excellent hardness', 'Gloss retention', 'Low yellowing', 'Durable finish'],
+    images: ['']
+
   },
 
   // Polyster Putty
@@ -294,6 +335,8 @@ export const PRODUCTS = [
     description: 'Lightweight polyester body filler formulated for easy application, smooth sanding, and efficient surface leveling.',
     applications: ['Automotive repair', 'Surface leveling', 'Dent filling'],
     features: ['Low density', 'Easy sanding', 'Strong adhesion', 'Smooth finish'],
+    images: ['']
+
   },
   {
     id: 'polisher-putty',
@@ -302,6 +345,8 @@ export const PRODUCTS = [
     description: 'Fine finishing putty designed to eliminate minor surface imperfections before topcoat application.',
     applications: ['Final surface preparation', 'Automotive refinishing', 'Industrial finishing'],
     features: ['Ultra-smooth finish', 'Easy application', 'Quick curing'],
+    images: ['']
+
   },
 
   // Spray Products
@@ -312,6 +357,7 @@ export const PRODUCTS = [
     description: 'Ready-to-use aerosol spray coating offering convenience, consistent spray pattern, and fast drying performance.',
     applications: ['Touch-ups', 'Maintenance work', 'Small components'],
     features: ['Easy application', 'Uniform spray', 'Fast drying', 'Portable solution'],
+    images: ['/images/Products/aerofast_spray.png']
   },
 
 
