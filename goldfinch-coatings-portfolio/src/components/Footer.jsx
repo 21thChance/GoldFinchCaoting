@@ -1,7 +1,11 @@
 import { Link } from "react-router-dom";
 import { NAV_LINKS } from "../Containts"
 import { COMPANY_DETAILS } from "../Containts";
-import { DockIcon, Mail, MapPin, Phone } from "lucide-react";
+import { DockIcon, Linkedin, LinkedinIcon, Mail, MapPin, Phone } from "lucide-react";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {  faLinkedin } from '@fortawesome/free-brands-svg-icons';
+
+import { SOCIAL_LINKS } from "../Containts";
 
 export function Footer() {
     return (
@@ -61,6 +65,21 @@ export function Footer() {
                                 <span className="text-sm text-slate-500">GST No : {COMPANY_DETAILS.GST_No}</span>
                             </li>
                         </ul>
+                            <h3 className="text-sm font-bold uppercase tracking-wider text-brand-blue mt-4">Follow Us</h3>
+                        <div className="flex items-center gap-4 mt-4">
+                            <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer  " className="text-2xl text-brand-blue-dark transition-colors">
+                                <FontAwesomeIcon icon={faLinkedin} size="lg"
+                                />
+                            </a>
+                            {/* <a href={SOCIAL_LINKS.Facebook} target="_blank" rel="noopener noreferrer  " className="text-2xl text-brand-blue-dark transition-colors">
+                                <FontAwesomeIcon icon={faFacebook} size="lg"
+                                />
+                            </a>
+                            <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer  " className="text-2xl text-pink-500 transition-colors">
+                                <FontAwesomeIcon icon={faInstagram} size="lg"
+                                />
+                            </a> */}
+                        </div>
                     </div>
 
                     {/* Industrial Bio */}

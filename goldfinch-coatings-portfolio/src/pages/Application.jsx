@@ -25,13 +25,7 @@ export function Application() {
                   className={`relative aspect-video rounded-2xl overflow-hidden shadow-xl border border-slate-100 
                   ${index % 2 === 1 ? "lg:order-2" : "lg:order-1"}`}
                 >
-                  {/* <img
-                    src={app.image || "/images/placeholder.svg"}
-                    alt={app.title}
-                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-                  /> */}
                   <ImageCarousel images={app.image || "/images/placeholder.svg"} />
-                  
                 </div>
 
                 <div className={`

@@ -6,7 +6,7 @@ export function Home() {
         <>
 
             <section className="relative overflow-hidden bg-brand-blue py-20 text-white md:py-32 h-[600px] flex items-center" >
-                <div className="absolute inset-0 z-0 opacity-50">
+                <div className="absolute inset-0 z-0 opacity-35">
                     {/* <img src="\images\Industrial_paint_manufacturing_atGoldfinchCoatings.png"
                         alt="Industrial backgroung"
                         className="h-full w-full object-cover"
