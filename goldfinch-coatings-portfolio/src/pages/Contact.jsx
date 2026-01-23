@@ -24,7 +24,13 @@ export function Contact() {
     const [isSubmitted, setIsSubmitted] = useState(false)
 
     const handleSubmit = (e) => {
+
         e.preventDefault();
+
+        if(!formData.full_name || !formData.email || !formData.company || !formData.phone || !formData.message){
+            alert("Please fill all the fields.");
+            return;
+        }
 
         emailjs
             .send(
