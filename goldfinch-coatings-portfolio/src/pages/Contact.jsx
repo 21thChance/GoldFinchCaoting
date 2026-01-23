@@ -5,11 +5,14 @@ import emailjs from "@emailjs/browser"
 
 export function Contact() {
     const [formData, setFormData] = useState({
-        name: "",
+        full_name: "",
         email: "",
-        contactNo: "",
+        company: "",
+        phone: "",
         message: "",
-    })
+    });
+
+
 
     const handleChanges = (event) => {
         const { name, value } = event.target
@@ -23,41 +26,38 @@ export function Contact() {
     const handleSubmit = (e) => {
         e.preventDefault();
 
-        // 1. Capture the data from the form
-        const formData = new FormData(e.currentTarget);
-        const data = Object.fromEntries(formData.entries());
+        //   const templateParams = {
+        //     full_name: formData.full_name,
+        //     email: formData.email,
+        //     company: formData.company,
+        //     phone: formData.phone,
+        //     message: formData.message,
+        //   };
 
-        emailjs.send(
-            import.meta.env.VITE_EMAIL_SERVICE_ID,
-            import.meta.env.VITE_EMAIL_TEMPLATE_ID,
-            data,
-            import.meta.env.VITE_EMAIL_PUBLIC_KEY
-        )
+        emailjs
+            .send(
+                import.meta.env.VITE_EMAILJS_SERVICE_ID,
+                import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+                formData,
+                import.meta.env.VITE_EMAILJS_USER_ID
+            )
             .then(() => {
-                // 2. Log data for testing (or send to your API/Email service)
-                console.log("Form Submission Received:", data);
-
-                // 3. Show the success state
                 setIsSubmitted(true);
-
                 setFormData({
-                    name: "",
+                    full_name: "",
                     email: "",
-                    contactNo: "",
+                    company: "",
+                    phone: "",
                     message: "",
                 });
-
-            }
-            )
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            })
             .catch((error) => {
-                console.error("Error sending email:", error);
+                console.error("EmailJS error:", error);
+                alert("Something went wrong. Please try again.");
             });
-
-
-
-        // 4. Optional: Scroll to the top of the card so they see the success message
-        window.scrollTo({ top: 0, behavior: 'smooth' });
     };
+
     return (
         <>
             <section className="bg-slate-100 py-16 md:py-24">
@@ -104,13 +104,14 @@ export function Contact() {
                                             </button>
                                         </div>
                                     ) : (
-                                        <form onSubmit={handleSubmit} className="space-y-4">
+                                        <div className="space-y-4 w-full">
                                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                                 <div className="space-y-2">
                                                     <label className="text-sm font-semibold text-slate-700" htmlFor="name">Full Name</label>
                                                     <input
                                                         id="name"
-                                                        name="name"
+                                                        name="full_name"
+                                                        value={formData.full_name}
                                                         type="text"
                                                         onChange={handleChanges}
                                                         className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none"
@@ -121,6 +122,7 @@ export function Contact() {
                                                     <input
                                                         id="email"
                                                         name="email"
+                                                        value={formData.email}
                                                         onChange={handleChanges}
                                                         type="email"
                                                         className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your email" required />
@@ -130,22 +132,44 @@ export function Contact() {
 
                                                 <div className="space-y-2">
                                                     <label className="text-sm font-semibold text-slate-700" htmlFor="company">Company Name</label>
-                                                    <input id="company" name="company" onChange={handleChanges} className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
+                                                    <input
+                                                        id="company"
+                                                        name="company"
+                                                        value={formData.company}
+                                                        type="text"
+                                                        onChange={handleChanges}
+                                                        className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
                                                 </div>
                                                 <div className="space-y-2">
-                                                    <label className="text-sm font-semibold text-slate-700" htmlFor="contactNo">Contact No</label>
-                                                    <input id="contactNo" name="contactNo" onChange={handleChanges} className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
+                                                    <label className="text-sm font-semibold text-slate-700" htmlFor="phone">Contact No</label>
+                                                    <input
+                                                        id="phone"
+                                                        name="phone"
+                                                        type="number"
+                                                        maxLength={10}
+                                                        value={formData.phone}
+                                                        onChange={handleChanges}
+                                                        className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none" placeholder="Enter your Industry name" required />
                                                 </div>
 
                                             </div>
                                             <div className="space-y-2">
                                                 <label className="text-sm font-semibold text-slate-700" htmlFor="message">How can we help?</label>
-                                                <textarea id="message" onChange={handleChanges} className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none min-h-[100px]" placeholder="Tell us about your project or request product samples..." required />
+                                                <textarea
+                                                    id="message"
+                                                    name="message"
+                                                    value={formData.message}
+                                                    onChange={handleChanges}
+                                                    className="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-brand-blue outline-none min-h-[100px]"
+                                                    placeholder="Tell us about your project or request product samples..."
+                                                    required />
                                             </div>
-                                            <button type="submit" className="w-full md:w-auto px-10 py-3 bg-brand-blue text-white font-bold rounded-lg hover:bg-brand-blue-dark shadow-lg transition-all">
+                                            <button
+                                                onClick={handleSubmit}
+                                                type="submit" className="w-full md:w-auto px-10 py-3 bg-brand-blue text-white font-bold rounded-lg hover:bg-brand-blue-dark shadow-lg transition-all">
                                                 Submit Request
                                             </button>
-                                        </form>
+                                        </div>
                                     )}
                                 </div>
                             </div>

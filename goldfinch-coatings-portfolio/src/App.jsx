@@ -7,6 +7,9 @@ import { About } from './pages/About'
 import { Contact } from './pages/Contact'
 import { Application } from './pages/Application'
 import { Products } from './pages/Products'
+import SplashCursor from './components/UI/SplashCursor'
+
+
 
 export function App() {
   return (
@@ -24,7 +27,7 @@ export function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
-
+<SplashCursor />
       <Footer />
     </>
 
