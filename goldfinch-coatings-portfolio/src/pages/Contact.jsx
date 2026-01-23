@@ -30,7 +30,16 @@ export function Contact() {
         if(!formData.full_name || !formData.email || !formData.company || !formData.phone || !formData.message){
             alert("Please fill all the fields.");
             return;
+        }else if(formData.phone.length < 10){
+            alert("Please enter a valid 10-digit phone number.");
+            return;
+        }else if(!/\S+@\S+\.\S+/.test(formData.email)){
+            alert("Please enter a valid email address.");
+            return;
         }
+        else{
+
+        
 
         emailjs
             .send(
@@ -54,6 +63,7 @@ export function Contact() {
                 console.error("EmailJS error:", error);
                 alert("Something went wrong. Please try again.");
             });
+        }
     };
 
     return (
