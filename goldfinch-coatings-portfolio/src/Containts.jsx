@@ -17,7 +17,7 @@ export const NAV_LINKS = [
 ];
 
 export const SOCIAL_LINKS = {
-  linkedin: "",
+  linkedin: "http://linkedin.com/",
   Facebook: "",
   instagram: "",
 

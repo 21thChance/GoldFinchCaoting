@@ -26,14 +26,6 @@ export function Contact() {
     const handleSubmit = (e) => {
         e.preventDefault();
 
-        //   const templateParams = {
-        //     full_name: formData.full_name,
-        //     email: formData.email,
-        //     company: formData.company,
-        //     phone: formData.phone,
-        //     message: formData.message,
-        //   };
-
         emailjs
             .send(
                 import.meta.env.VITE_EMAILJS_SERVICE_ID,
