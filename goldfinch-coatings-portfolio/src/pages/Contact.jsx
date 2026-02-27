@@ -27,42 +27,42 @@ export function Contact() {
 
         e.preventDefault();
 
-        if(!formData.full_name || !formData.email || !formData.company || !formData.phone || !formData.message){
+        if (!formData.full_name || !formData.email || !formData.company || !formData.phone || !formData.message) {
             alert("Please fill all the fields.");
             return;
-        }else if(formData.phone.length < 10){
+        } else if (formData.phone.length < 10) {
             alert("Please enter a valid 10-digit phone number.");
             return;
-        }else if(!/\S+@\S+\.\S+/.test(formData.email)){
+        } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
             alert("Please enter a valid email address.");
             return;
         }
-        else{
+        else {
 
-        
 
-        emailjs
-            .send(
-                import.meta.env.VITE_EMAILJS_SERVICE_ID,
-                import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-                formData,
-                import.meta.env.VITE_EMAILJS_USER_ID
-            )
-            .then(() => {
-                setIsSubmitted(true);
-                setFormData({
-                    full_name: "",
-                    email: "",
-                    company: "",
-                    phone: "",
-                    message: "",
+
+            emailjs
+                .send(
+                    import.meta.env.VITE_EMAILJS_SERVICE_ID,
+                    import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+                    formData,
+                    import.meta.env.VITE_EMAILJS_USER_ID
+                )
+                .then(() => {
+                    setIsSubmitted(true);
+                    setFormData({
+                        full_name: "",
+                        email: "",
+                        company: "",
+                        phone: "",
+                        message: "",
+                    });
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                })
+                .catch((error) => {
+                    console.error("EmailJS error:", error);
+                    alert("Something went wrong. Please try again.");
                 });
-                window.scrollTo({ top: 0, behavior: "smooth" });
-            })
-            .catch((error) => {
-                console.error("EmailJS error:", error);
-                alert("Something went wrong. Please try again.");
-            });
         }
     };
 
@@ -206,13 +206,18 @@ export function Contact() {
                                 </div>
                             </div>
 
-                            <div className="bg-slate-100 p-6 rounded-2xl border border-slate-200">
-                                <h4 className="font-bold text-brand-blue mb-3">Pune Proximity Advantage</h4>
-                                <p className="text-sm text-slate-600 leading-relaxed">
-                                    Located in Pune's industrial belt, we are strategically positioned to provide on-site technical
-                                    support and rapid sample delivery to our industrial partners.
-                                </p>
+                            <div className="w-full max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg border border-slate-200">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2962.315562900259!2d73.85313287397057!3d18.701353582427622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c9002cf47885%3A0xb2eaf716a3db6b9a!2sGoldfinch%20coatings-The%20sengol%20of%20color!5e1!3m2!1sen!2sin!4v1772186726522!5m2!1sen!2sin"
+                                    className="w-full  h-[300px] lg:h-[250px]"
+                                    style={{ border: 0 }}
+                                    allowFullScreen=""
+                                    loading="lazy"
+                                    referrerPolicy="no-referrer-when-downgrade"
+                                ></iframe>
                             </div>
+
+
                         </div>
 
                     </div>
