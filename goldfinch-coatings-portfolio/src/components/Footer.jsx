@@ -60,10 +60,10 @@ export function Footer() {
                                 <Mail className="h-5 w-5 text-brand-red shrink-0" />
                                 <span className="text-sm text-slate-500">{COMPANY_DETAILS.email}</span>
                             </li>
-                            <li className="flex items-center gap-3">
+                            {/* <li className="flex items-center gap-3">
                                 <DockIcon className="h-5 w-5 text-brand-red shrink-0" />
                                 <span className="text-sm text-slate-500">GST No : {COMPANY_DETAILS.GST_No}</span>
-                            </li>
+                            </li> */}
                         </ul>
                             <h3 className="text-sm font-bold uppercase tracking-wider text-brand-blue mt-4">Follow Us</h3>
                         <div className="flex items-center gap-4 mt-4">
@@ -95,7 +95,7 @@ export function Footer() {
                 {/* Copyright Bar */}
                 <div className="mt-12 border-t pt-8">
                     <p className="text-center text-xs text-slate-400">
-                        &copy; {new Date().getFullYear()} {COMPANY_DETAILS.name}. All rights reserved.
+                        &copy; {2026} {COMPANY_DETAILS.name}. All rights reserved.
                     </p>
                 </div>
             </div>
