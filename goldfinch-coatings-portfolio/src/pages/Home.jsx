@@ -1,11 +1,20 @@
 import { Link } from 'react-router-dom'
 import { APPLICATIONS, COMPANY_DETAILS, partners, WHY_CHOOSE_US } from '../Containts'
-import { ArrowRight, MapPin, Shield, Users, Zap } from 'lucide-react'
+import { ArrowRight, ChevronLeft, ChevronRight, MapPin, Shield, Users, Zap } from 'lucide-react'
+// Import Swiper React components
+import { Swiper, SwiperSlide } from 'swiper/react';
+
+// Import Swiper styles
+import 'swiper/css';
+import 'swiper/css/pagination';
+import 'swiper/css/navigation';
+import 'swiper/css/autoplay';
+import { Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
 export function Home() {
     return (
         <>
 
-            <section className="relative overflow-hidden bg-brand-blue py-20 text-white md:py-32 h-[600px] flex items-center" >
+            <section className="relative overflow-hidden bg-brand-blue py-20 text-white md:py-32 flex items-center" >
                 <div className="absolute inset-0 z-0 opacity-35">
                     {/* <img src="\images\Industrial_paint_manufacturing_atGoldfinchCoatings.png"
                         alt="Industrial backgroung"
@@ -49,48 +58,88 @@ export function Home() {
                     </div>
                 </div>
             </section>
-            <section className='py-20 bg-gray-50'>
-                <div className='container mx-auto px-4 sm:px-6 lg:px-8'>
-                    <div className='text-center mb-20'>
+            <section className='py-10 bg-gray-50 '>
+                <div className='container mx-auto px-4 sm:px-6 lg:px-8 '>
+                    <div className='text-center mb-16 '>
                         <h2 className='text-3xl font-bold tracking-tight text-slate-800 sm:text-4xl'>Market Segments</h2>
                         <div className='h-1.5 w-25 bg-brand-gold mx-auto mt-4 rounded-full' />
                     </div>
-                    <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-                        {APPLICATIONS.map((app) => (
-                            <div
-                                key={app.id}
-                                className="overflow-hidden rounded-lg bg-white shadow-lg transition-all hover:shadow-xl flex flex-col h-full border border-slate-100"
-                            >
-                                {/* Image Container */}
-                                <div className="relative aspect-4/3 w-full overflow-hidden">
-                                    <img
-                                        src={app.image[0] || "/images/placeholder.svg"}
-                                        alt={app.title}
-                                        className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
-                                    />
-                                </div>
+                    <div className="relative group px-4 sm:px-10">
+                        <Swiper
+                            modules={[Navigation, Pagination, A11y]}
+                            // 1. Configure custom classes for the navigation buttons
+                            navigation={{
+                                prevEl: '.custom-swiper-prev',
+                                nextEl: '.custom-swiper-next',
+                            }}
+                            spaceBetween={30}
+                            slidesPerView={1.5}
+                            loop={true}
+                            autoplay={{
+                                delay: 3000,
+                                disableOnInteraction: false,
+                            }}
+                            pagination={{
+                                clickable: true
+                            }}
+                            breakpoints={{
+                                640: {
+                                    slidesPerView: 2,
+                                    spaceBetween: 20,
+                                },
+                                1024: {
+                                    slidesPerView: 3,
+                                    spaceBetween: 30,
+                                },
+                                1280: {
+                                    slidesPerView: 4,
+                                    spaceBetween: 30,
+                                },
+                            }}
+                            className="pb-12 static" // 'static' prevents Swiper from trapping absolute elements
+                        >
+                            {APPLICATIONS.map((app) => (
+                                <SwiperSlide key={app.id} className="h-auto pb-4">
+                                    <div className="group h-full overflow-hidden rounded-lg shadow-sm transition-all hover:shadow-xl flex flex-col border border-slate-200 bg-white">
+                                        {/* Image Container */}
+                                        <div className="relative aspect-4/3 w-full overflow-hidden">
+                                            <img
+                                                src={app.image[0] || "/images/placeholder.svg"}
+                                                alt={app.title}
+                                                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                                            />
+                                        </div>
 
-                                {/* Content Container */}
-                                <div className="flex flex-1 flex-col p-6">
-                                    <h3 className="text-xl font-bold text-slate-900 mb-2">
-                                        {app.title.split("&")[0]}
-                                    </h3>
+                                        {/* Content Container */}
+                                        <div className="flex flex-1 flex-col p-6 bg-white">
+                                            <h3 className="text-xl font-bold text-slate-900 mb-2">
+                                                {app.title.split("&")[0]}
+                                            </h3>
+                                            <p className="text-sm text-slate-600 line-clamp-4 flex-1">
+                                                {app.description}
+                                            </p>
+                                            <Link to="/applications" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-brand-blue-dark transition-colors">
+                                                Learn More <ArrowRight className="size-4" />
+                                            </Link>
+                                        </div>
+                                    </div>
+                                </SwiperSlide>
+                            ))}
+                        </Swiper>
 
-                                    <p className="text-sm text-slate-600 line-clamp-5 flex-1">
-                                        {app.description}
-                                    </p>
+                        {/* 2. Custom Navigation Buttons */}
+                        {/* Left Arrow */}
+    <button className="custom-swiper-prev absolute z-10 flex size-10 items-center justify-center rounded-full bg-white text-slate-800 shadow-md border border-slate-100 transition-all duration-300 hover:bg-brand-blue hover:text-white disabled:hidden
+    bottom-0 left-4 translate-y-0 md:bottom-auto md:top-1/2 md:-translate-y-1/2 md:left-0">
+        <ChevronLeft className="size-6" />
+    </button>
 
-                                    <Link
-                                        to="/applications"
-                                        className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-brand-blue-dark transition-colors"
-                                    >
-                                        Learn More <ArrowRight className="size-4" />
-                                    </Link>
-                                </div>
-                            </div>
-                        ))}
+    {/* Right Arrow */}
+    <button className="custom-swiper-next absolute z-10 flex size-10 items-center justify-center rounded-full bg-white text-slate-800 shadow-md border border-slate-100 transition-all duration-300 hover:bg-brand-blue hover:text-white disabled:hidden
+    bottom-0 right-4 translate-y-0 md:bottom-auto md:top-1/2 md:-translate-y-1/2 md:right-0">
+        <ChevronRight className="size-6" />
+    </button>
                     </div>
-
                 </div>
             </section>
             <section className="py-20 bg-white ">
@@ -162,11 +211,11 @@ export function Home() {
                     <div className="relative w-full overflow-hidden marquee-mask">
                         <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
                             {[...partners, ...partners].map((partner, index) => (
-                                <div key={index} className="flex items-center justify-center px-25">
+                                <div key={index} className="flex items-center justify-center px-10 md:px-20">
                                     <img
                                         src={partner.logo}
                                         alt={partner.name}
-                                        className="h-25 object-contain opacity-100 transition-all duration-300"
+                                        className="h-20 object-contain opacity-100 transition-all duration-300"
                                     />
                                 </div>
                             ))}

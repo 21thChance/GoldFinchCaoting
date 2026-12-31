@@ -33,7 +33,7 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   to={link.href}
-                  className={`text font-bold transition-colors hover:underline hover:text-brand-blue ${pathname === link.href ? "text-brand-blue" : "text-slate-600"
+                  className={`text font-semibold transition-colors hover:underline hover:text-brand-blue ${pathname === link.href ? "text-brand-blue" : "text-slate-600"
                     }`}
                 >
                   {link.label}

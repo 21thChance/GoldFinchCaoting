@@ -5,7 +5,7 @@ export const COMPANY_DETAILS = {
   location: 'Pune – Gat no.90, jadhav wasti chimbali, tal, dist, Khed, Maharashtra 412105',
   email: 'info@goldfinchcoatings.com',
   phone: '+91 902 156 6322',
-  GST_No: '27AWHPD3176B1ZV'
+  // GST_No: '27AWHPD3176B1ZV'
 }
 
 export const NAV_LINKS = [
@@ -44,7 +44,7 @@ export const APPLICATIONS = [
   },
   {
     id: 'general-industrial',
-    title: 'General Industrial Fabrication (Agro, Auto, Electrical)',
+    title: 'Industrial Fabrication',
     description: 'Versatile coating solutions for diverse industrial manufacturing needs, from small components to large fabricated structures, ensuring lasting protection and professional finish.',
 
     image: ['/images/Applications/General_Industrial_Fabrication_3.png',
@@ -61,7 +61,7 @@ export const APPLICATIONS = [
       '/images/Applications/furniture-wood.png',
       '/images/Applications/furniture_wood.jpeg',
     ],
-    products: ['PU Topcoats (Matte/Satin/Gloss)', 'Custom Colors', 'Special Effects'],
+    products: ['PU Topcoats (Matt/Satin/Gloss)', 'Custom Colors', 'Special Effects'],
   },
   {
     id: 'glass-decorative',
@@ -125,14 +125,14 @@ export const WHY_CHOOSE_US = [
 export const CATEGORIES = [
   "All Products",
   "Polyurethane (PU) Systems",
+  "1K System",
   "Epoxy Systems",
   "Fast Drying",
   "Color & Special Effects",
   "Art Resins",
   "Polyester Putty",
-  "Spray Products",
-
-
+  "Thinners"
+  // "Spray Products"
 ]
 
 export const PRODUCTS = [
@@ -142,7 +142,7 @@ export const PRODUCTS = [
     category: 'Polyurethane (PU) Systems',
     name: 'PU Primer',
     description: 'High-performance polyurethane primer for superior adhesion and corrosion protection on metal substrates.',
-    applications: ['Metal preparation', 'Industrial equipment', 'Structural steel'],
+    applications: ['Metal substance', 'Plastic Substance', 'Wood Substance', 'Glass Substance', 'Industrial equipment', 'Structural steel'],
     features: ['Excellent adhesion', 'Corrosion resistance', 'Fast drying', 'Easy sanding'],
     images: ['']
   },
@@ -151,17 +151,17 @@ export const PRODUCTS = [
     category: 'Polyurethane (PU) Systems',
     name: 'PU Topcoat - High Gloss',
     description: 'Premium polyurethane topcoat delivering exceptional gloss retention and weather resistance.',
-    applications: ['Machinery', 'Automotive parts', 'Industrial equipment'],
+    applications: ['Machinery', 'Automotive Parts', 'FRP Substance', 'Plastic Substance', 'Wood Substance', 'Glass Substance', 'Industrial equipment'],
     features: ['High gloss finish', 'UV resistance', 'Chemical resistance', 'Long-lasting durability'],
     images: ['']
   },
   {
-    id: 'pu-topcoat-matte',
+    id: 'pu-topcoat-matt',
     category: 'Polyurethane (PU) Systems',
-    name: 'PU Topcoat - Matte',
-    description: 'Sophisticated matte finish polyurethane coating for modern industrial aesthetics.',
-    applications: ['Contemporary furniture', 'Industrial design', 'Architectural elements'],
-    features: ['Smooth matte finish', 'Fingerprint resistant', 'Easy to clean', 'Durable protection'],
+    name: 'PU Topcoat - Matt',
+    description: 'Sophisticated matt finish polyurethane coating for modern industrial aesthetics.',
+    applications: ['Contemporary furniture', 'Industrial design', 'Architectural elements', 'Plastic Substance', 'Wood Substance', 'Glass Substance'],
+    features: ['Smooth matt finish', 'Fingerprint resistant', 'Easy to clean', 'Durable protection'],
     images: ['']
 
   },
@@ -170,7 +170,7 @@ export const PRODUCTS = [
     category: 'Polyurethane (PU) Systems',
     name: 'PU Topcoat - Satin',
     description: 'Balanced satin finish combining elegance with practical performance.',
-    applications: ['Wood furniture', 'Metal fabrication', 'General industrial use'],
+    applications: ['Wood furniture', 'Metal fabrication', 'General industrial use', 'Glass Substance', 'Plastic Substance'],
     features: ['Elegant satin finish', 'Good scratch resistance', 'Easy maintenance', 'Versatile application'],
     images: ['']
 
@@ -180,7 +180,7 @@ export const PRODUCTS = [
     category: 'Polyurethane (PU) Systems',
     name: 'PU Basecoat',
     description: 'High-performance polyurethane base coat formulated to provide excellent adhesion and uniform color foundation.',
-    applications: ['Metal substrates', 'Wood surfaces', 'Industrial components'],
+    applications: ['Metal substrates', 'Wood surfaces', 'Industrial components', 'Glass Substance', 'Plastic Substance'],
     features: ['Strong adhesion', 'Smooth base layer', 'Compatible with PU topcoats'],
     images: ['']
 
@@ -190,7 +190,7 @@ export const PRODUCTS = [
     category: 'Polyurethane (PU) Systems',
     name: 'PU Clear Coat',
     description: 'Transparent polyurethane clear coat delivering superior gloss, protection, and weather resistance.',
-    applications: ['Automotive parts', 'Furniture', 'Decorative finishes'],
+    applications: ['Automotive parts', 'Decorative finishes', 'Plastic Substance', 'Wood Substance', 'Glass Substance'],
     features: ['High transparency', 'UV resistance', 'Scratch resistance', 'Long-lasting protection'],
     images: ['']
 
@@ -200,7 +200,7 @@ export const PRODUCTS = [
     category: 'Polyurethane (PU) Systems',
     name: 'PU Metallic Shades',
     description: 'Polyurethane-based metallic shades designed to achieve premium metallic visual effects.',
-    applications: ['Decorative furniture', 'Architectural elements', 'Special effect coatings'],
+    applications: ['Decorative furniture', 'Architectural elements', 'Special effect coatings', 'Plastic Substance', 'Glass Substance'],
     features: ['Rich metallic finish', 'Uniform appearance', 'Custom shade availability'],
     images: ['']
 
@@ -218,23 +218,47 @@ export const PRODUCTS = [
     images: ['']
 
   },
-  {
-    id: '1k-epoxy-primer',
-    category: 'Epoxy Systems',
-    name: '1K Epoxy Primer',
-    description: 'Single-component epoxy primer offering reliable adhesion and corrosion protection for industrial applications.',
-    applications: ['Heavy machinery', 'Structural steel', 'Industrial tanks'],
-    features: ['Superior adhesion', 'Corrosion protection', 'High build'],
-    images: ['']
-
-  },
+  
   {
     id: 'pigment-paste',
     category: 'Epoxy Systems',
     name: 'Pigment Pastes',
     description: 'Concentrated pigment pastes for custom color development in epoxy and polyurethane systems.',
-    applications: ['Custom color matching', 'Special effects', 'Industrial color systems'],
+    applications: ['Custom color matching', 'Special effects', 'Industrial color systems', 'epoxy flooring pigment paste'],
     features: ['High concentration', 'Excellent dispersion', 'Wide color range', 'Compatible with PU/Epoxy'],
+    images: ['']
+
+  },
+
+  // 1k primer
+  {
+    id: '1K system',
+    category: '1K System',
+    name: '1K Primer ',
+    description: '1K Plastic Primer is a fast-drying, ready-to-use adhesion promoter designed to provide excellent bonding on automotive and industrial plastic surfaces, ensuring a smooth and durable base for subsequent paint coatings.',
+    applications: ['Automotive plastic bumpers',
+      'ABS plastic components',
+      'PP and PP/EPDM plastic parts',
+      'PVC plastic components',
+      'Automotive interior and exterior plastic parts',
+      'Industrial plastic mouldings'],
+    features: ['Excellent adhesion to plastic surfaces',
+      'Fast drying properties',
+      'Ready-to-use, single-component formulation',
+      'Smooth and uniform film formation',
+      'Excellent adhesion with subsequent paint coatings',
+      'Easy spray application',
+      'Improves topcoat bonding and durability'],
+    images: ['']
+
+  },
+  {
+    id: '1k epoxy primer',
+    category: '1K System',
+    name: '1K Epoxy Primer',
+    description: 'Single-component epoxy primer offering reliable adhesion and corrosion protection for industrial applications.',
+    applications: ['Heavy machinery', 'Structural steel', 'Industrial tanks', 'Alloy Wheel', 'Metal Substract'],
+    features: ['Superior adhesion', 'Corrosion protection', 'High build'],
     images: ['']
 
   },
@@ -245,7 +269,7 @@ export const PRODUCTS = [
     category: 'Fast Drying',
     name: 'Fast Drying Acrylic',
     description: 'Fast-curing acrylic coating designed for quick turnaround industrial and maintenance applications.',
-    applications: ['Maintenance painting', 'Quick repairs', 'Industrial components'],
+    applications: ['Maintenance painting', 'Quick repairs', 'Industrial components', 'Aerosol paints'],
     features: ['Rapid curing', 'Good gloss retention', 'Weather resistance'],
     images: ['']
 
@@ -255,7 +279,7 @@ export const PRODUCTS = [
     category: 'Fast Drying',
     name: 'Quick Drying Enamel',
     description: 'Rapid-drying synthetic enamel for quick turnaround projects.',
-    applications: ['Maintenance painting', 'Quick repairs', 'Touch-ups', 'General industrial'],
+    applications: ['Maintenance painting', 'Quick repairs', 'Touch-ups', 'General industrial', 'Metal Structure'],
     features: ['Rapid drying', 'Good coverage', 'Brush/spray application', 'Cost-effective'],
     images: ['']
 
@@ -349,16 +373,89 @@ export const PRODUCTS = [
 
   },
 
-  // Spray Products
+  // Spray Products [Removed this product as per client requirement]
+  // {
+  //   id: 'aerofast-aerosol',
+  //   category: 'Spray Products',
+  //   name: 'AEROFAST Aerosol Spray',
+  //   description: 'Ready-to-use aerosol spray coating offering convenience, consistent spray pattern, and fast drying performance.',
+  //   applications: ['Touch-ups', 'Maintenance work', 'Small components'],
+  //   features: ['Easy application', 'Uniform spray', 'Fast drying', 'Portable solution'],
+  //   images: ['/images/Products/aerofast_spray.png']
+  // },
+
   {
-    id: 'aerofast-aerosol',
-    category: 'Spray Products',
-    name: 'AEROFAST Aerosol Spray',
-    description: 'Ready-to-use aerosol spray coating offering convenience, consistent spray pattern, and fast drying performance.',
-    applications: ['Touch-ups', 'Maintenance work', 'Small components'],
-    features: ['Easy application', 'Uniform spray', 'Fast drying', 'Portable solution'],
-    images: ['/images/Products/aerofast_spray.png']
+    id: 'nc-thinner',
+    category: 'Thinners',
+    name: 'NC Thinner',
+    description: 'Fast-evaporating thinner formulated for nitrocellulose paints, providing excellent dilution, flow and smooth finish.',
+    applications: ['NC Paints', 'NC Primers', 'NC Lacquers', 'Wood Coatings', 'Industrial Coatings'],
+    features: ['Fast drying', 'Excellent solvency', 'Smooth flow and levelling'],
+    images: ['']
   },
+  {
+    id: 'pu-thinner',
+    category: 'Thinners',
+    name: 'PU Thinner',
+    description: 'Specially formulated thinner for polyurethane coatings, ensuring proper viscosity, smooth application and uniform surface finish.',
+    applications: ['PU Paints', 'PU Primers', 'Automotive Coatings', 'Furniture Coatings', 'Industrial PU Coatings'],
+    features: ['Balanced evaporation', 'Excellent flow and levelling', 'Smooth surface finish'],
+    images: ['']
+  },
+  {
+    id: 'epoxy-thinner',
+    category: 'Thinners',
+    name: 'Epoxy Thinner',
+    description: 'Special-purpose thinner designed for epoxy-based coatings, providing suitable viscosity adjustment and application consistency.',
+    applications: ['Epoxy Primers', 'Epoxy Topcoats', 'Industrial Floor Coatings', 'Protective Coatings', 'Metal Coatings'],
+    features: ['Effective dilution', 'Good compatibility', 'Improved application properties'],
+    images: ['']
+  },
+  {
+    id: 'synthetic-thinner',
+    category: 'Thinners',
+    name: 'Synthetic Thinner',
+    description: 'General-purpose thinner formulated for synthetic enamel paints and alkyd-based coatings for consistent application and finish.',
+    applications: ['Synthetic Enamels', 'Alkyd Primers', 'Metal Paints', 'Industrial Coatings', 'Machinery Painting'],
+    features: ['Good solvency', 'Smooth application', 'Consistent finish'],
+    images: ['']
+  },
+  {
+    id: 'acrylic-thinner',
+    category: 'Thinners',
+    name: 'Acrylic Thinner',
+    description: 'Specially blended thinner for solvent-based acrylic coatings, offering controlled evaporation and excellent surface levelling.',
+    applications: ['Acrylic Paints', 'Automotive Coatings', 'Industrial Acrylic Coatings', 'Metal Coatings'],
+    features: ['Excellent compatibility', 'Smooth flow', 'Uniform finish'],
+    images: ['']
+  },
+  {
+    id: 'melamine-thinner',
+    category: 'Thinners',
+    name: 'Melamine Thinner',
+    description: 'Specialized thinner for melamine-based wood coatings, ensuring suitable viscosity, smooth application and a uniform finish.',
+    applications: ['Melamine Wood Coatings', 'Furniture Finishes', 'Wood Primers', 'Interior Wood Coatings'],
+    features: ['Good dilution properties', 'Smooth levelling', 'Consistent finish'],
+    images: ['']
+  },
+  {
+    id: 'general-purpose-thinner',
+    category: 'Thinners',
+    name: 'General Purpose Thinner',
+    description: 'Versatile solvent blend developed for compatible industrial paints and coatings, supporting efficient dilution and application.',
+    applications: ['Industrial Paints', 'Metal Coatings', 'Machinery Paints', 'General Maintenance Painting'],
+    features: ['Multi-purpose application', 'Good solvency', 'Economical solution'],
+    images: ['']
+  },
+  {
+    id: 'cleaning-thinner',
+    category: 'Thinners',
+    name: 'Cleaning Thinner',
+    description: 'Solvent blend designed for cleaning compatible paint application equipment and removing uncured coating residues.',
+    applications: ['Spray Guns', 'Paint Mixing Equipment', 'Painting Tools', 'Industrial Equipment Cleaning'],
+    features: ['Effective cleaning', 'Removes paint residues', 'Equipment maintenance'],
+    images: ['']
+  }
 
 
 
